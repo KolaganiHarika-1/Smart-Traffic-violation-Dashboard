@@ -1,0 +1,72 @@
+[
+  {
+    "id": "TV-24081",
+    "plate": "AP 16 DK 4821",
+    "type": "No Helmet",
+    "location": "Benz Circle",
+    "time": "10:42:18",
+    "status": "Pending",
+    "severity": "High",
+    "camera": "CAM-04"
+  },
+  {
+    "id": "TV-24080",
+    "plate": "AP 07 CX 9032",
+    "type": "Signal Jump",
+    "location": "MG Road Junction",
+    "time": "10:40:52",
+    "status": "Verified",
+    "severity": "Critical",
+    "camera": "CAM-02"
+  },
+  {
+    "id": "TV-24079",
+    "plate": "TS 09 EF 1188",
+    "type": "Wrong Parking",
+    "location": "Governor Peta",
+    "time": "10:37:09",
+    "status": "Pending",
+    "severity": "Medium",
+    "camera": "CAM-11"
+  },
+  {
+    "id": "TV-24078",
+    "plate": "AP 16 BN 7710",
+    "type": "Triple Riding",
+    "location": "Ramavarappadu",
+    "time": "10:33:41",
+    "status": "Challan Issued",
+    "severity": "High",
+    "camera": "CAM-07"
+  },
+  {
+    "id": "TV-24077",
+    "plate": "AP 39 GH 5504",
+    "type": "No Seatbelt",
+    "location": "Eluru Road",
+    "time": "10:29:06",
+    "status": "Verified",
+    "severity": "Medium",
+    "camera": "CAM-09"
+  },
+  {
+    "id": "TV-24076",
+    "plate": "AP 16 QZ 2401",
+    "type": "Overspeeding",
+    "location": "Kanuru Main Road",
+    "time": "10:24:33",
+    "status": "Pending",
+    "severity": "Critical",
+    "camera": "CAM-15"
+  },
+  {
+    "id": "TV-24075",
+    "plate": "AP 16 AB 6219",
+    "type": "No Helmet",
+    "location": "Benz Circle",
+    "time": "10:19:20",
+    "status": "Challan Issued",
+    "severity": "High",
+    "camera": "CAM-04"
+  }
+]
